@@ -16,6 +16,7 @@ ofxCv can be found at https://github.com/kylemcdonald/ofxCv (use the right versi
 ### Extra files
 Extra files need to be downloaded and placed your app's data\model\patch_experts folder.
 Follow the steps at https://github.com/TadasBaltrusaitis/OpenFace/wiki/Model-download
+If you don't have those files, the application will fail to launch and will display an error message.
 
 ## Starting point
 It is recommended to use the provided example as a starting point for your app.
