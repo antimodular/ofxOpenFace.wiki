@@ -12,6 +12,10 @@ This addon uses ofxCv tracking to follow faces across multiple frames, when the 
 This addon has been developed and tested for the macOS platform in an x64 environment. Making it work on other platforms would require the dependencies to be compiled for different platforms. Look at file addon_config.mk for an idea of how to support different platforms.
 
 ## Dependencies
+### Homebrew
+You should use homebrew to install some libraries so that they can be found in /usr/local/lib:
+brew install tbb opencv3
+
 ### Addons
 This project depends on the following addons: ofxCv, ofxGui, ofxXmlSettings.
 ofxCv can be found at https://github.com/kylemcdonald/ofxCv (use the right version for your OF environment).
