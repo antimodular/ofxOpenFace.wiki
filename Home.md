@@ -14,7 +14,7 @@ This addon has been developed and tested for the macOS platform in an x64 enviro
 ## Dependencies
 ### Homebrew
 You should use homebrew to install some libraries so that they can be found in /usr/local/lib:
-brew install tbb opencv3
+**brew install tbb opencv3 dlib openblas**
 
 ### Addons
 This project depends on the following addons: ofxCv, ofxGui, ofxXmlSettings.
