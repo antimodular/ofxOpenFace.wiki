@@ -23,6 +23,5 @@ It is recommended to use the provided example as a starting point for your app.
 Use OpenFrameworks' project generator with GUI to generate the project files.
 
 # Further work
-The current implementation does not perform face analysis to compute Action Units (AU).
-https://en.wikipedia.org/wiki/Facial_Action_Coding_System
-See the preprocessor OFX_OPENFACE_DO_FACE_ANALYSIS. Because of issues implementing this feature (see https://github.com/TadasBaltrusaitis/OpenFace/issues/427#issuecomment-388156249), the feature was not added.
+* The current implementation does not perform face analysis to compute Action Units (AU). See https://en.wikipedia.org/wiki/Facial_Action_Coding_System. See the preprocessor OFX_OPENFACE_DO_FACE_ANALYSIS. Because of issues implementing this feature (see https://github.com/TadasBaltrusaitis/OpenFace/issues/427#issuecomment-388156249), the feature was not added.
+* Implement more features of OpenFace (e.g., recognizing people)
