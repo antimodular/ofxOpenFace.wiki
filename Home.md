@@ -4,6 +4,9 @@ Welcome to the ofxOpenFace wiki!
 This addon is an interface to the OpenFace library.
 It has been developed in macOS 10.13.3 x64 with version 0.9.8 of OpenFrameworks.
 
+## Tracking
+This addon uses ofxCv tracking to follow faces across multiple frames, when the feature is enabled. The face's bounding box is used for the tracking distances between frames.
+
 # Installation
 ## Foreword
 This addon has been developed and tested for the macOS platform in an x64 environment. Making it work on other platforms would require the dependencies to be compiled for different platforms. Look at file addon_config.mk for an idea of how to support different platforms.
