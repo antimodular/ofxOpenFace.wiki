@@ -21,9 +21,8 @@ The following settings are exposed in the app:
 * **settings/camera/cx** the camera's principal point x position in pixels
 * **settings/camera/cy** the camera's principal point y position in pixels
 
-<aside class="notice">
+:warning:
 If your app runs too fast (and/or the camera frame rate is too high), OpenFace will not work well because the OpenFace thread will not be processing consecutive frames. I had good results with an app frame rate of 15 FPS and a grabbed camera size of 320x240 px.
-</aside>
 
 # Keyboard
 * r: reset face model
