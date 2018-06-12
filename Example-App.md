@@ -4,6 +4,7 @@ At startup, the app looks for .dat and .mat files in the model/patch_experts fol
 
 # Settings
 The following settings are exposed in the app:
+* **settings/app/framerate** the application framerate. See note below.
 * **settings/camera/index** the index of the camera, in the traditional OF sense
 * **settings/camera/framerate** the requested frame rate of the app
 * **settings/camera/width** the requested camera width
@@ -19,6 +20,10 @@ The following settings are exposed in the app:
 * **settings/camera/fy** the camera's focal length fy
 * **settings/camera/cx** the camera's principal point x position in pixels
 * **settings/camera/cy** the camera's principal point y position in pixels
+
+<aside class="notice">
+If your app runs too fast (and/or the camera frame rate is too high), OpenFace will not work well because the OpenFace thread will not be processing consecutive frames. I had good results with an app frame rate of 15 FPS and a grabbed camera size of 320x240 px.
+</aside>
 
 # Keyboard
 * r: reset face model
